@@ -1,10 +1,10 @@
 cv:
-  name: Albert Einstein
-  label: Scientist
-  email: einstein@example.com
-  location: Princeton, NJ
+  name: Austin Fraley
+  label: Post-baccalaureate Researcher
+  email: fraley.a@ufl.edu
+  location: Gainesville, FL
   image: ""
-  summary: A German-born theoretical physicist, widely ranked among the greatest and most influential scientists of all time
+  summary: I am a dedicated post-baccalaureate researcher focused on galaxies and cosmology. My primary research interests include galaxy-black hole coevolution, merger observability timescales, and gravitational waves.
 
   social_networks:
     - network: X
@@ -15,126 +15,127 @@ cv:
       username: example
 
   address:
-    street: 2712 Broadway St
-    city: San Francisco
-    region: California
-    postalCode: CA 94115
+    street: 2001 Museum Road
+    city: Gainesville
+    region: Florida
+    postalCode: FL 32611
     countryCode: US
 
   sections:
     Education:
-      - institution: University of Zurich
-        location: Zurich, Switzerland
-        url: https://www.uzh.ch/
-        area: Physics
-        studyType: PhD
-        start_date: 1900
-        end_date: 1905
+      - institution: University of Florida
+        location: Gainesville, Florida, US
+        url: https://www.ufl.edu/
+        area: Physics & Astronomy
+        studyType: Undergraduate
+        start_date: 2022
+        end_date: 2024
         score: ""
-        courses: "Theory of Relativity"
+        courses: "Galaxies and Cosmology, Galactic Astronomy, Techniques in Observational Astronomy, Computational Astrophysics, Advanced Physics Laboratory, Statistical Mechanics, Quantum Mechanics, Thermal Physics, Electromagnetism, Classical Mechanics"
         highlights:
-          - Description 1.
-          - Description 2.
+          - "Thesis: The Lifetime of Visible Merger Features in IllustrisTNG"
+          - "Advisor: Dr. Laura Blecha"
+          - "GPA: 3.95/4.0"
 
-      - institution: Eidgenössische Technische Hochschule
-        location: Zurich, Switzerland
-        area: Physics
-        studyType: Federal teaching diploma
-        start_date: 1896
-        end_date: 1900
+      - institution: Santa Fe College
+        location: Gainesville, Florida, US
+        area: General Studies
+        studyType: Undergraduate
+        start_date: 2019
+        end_date: 2020
         highlights:
-          - Description 1.
-          - Description 2.
+          - "GPA: 3.97/4.0"
 
     Experience:
-      - company: Institute for Advanced Study, Princeton University
-        position: Professor of Theoretical Physics
-        location: Princeton University, NJ
-        start_date: 1933
-        end_date: 1955
-        summary: Teaching at Palmer Physical Laboratory (now 302 Frist Campus Center). While not a professor at Princeton, I associated with the physics professors and continued to give lectures on campus.
+      - company: Department of Physics, University of Florida
+        position: Post-baccalaureate Researcher
+        location: Gainesville, Florida, US
+        start_date: 2024
+        end_date: Present
+        summary: I am currently working in Laura Blecha's research group, focusing on galaxy evolution and galaxy mergers.
         highlights:
-          - Relativity
-          - Description 2.
+          - Developed a SKIRT radiative transfer pipeline for processing IllustrisTNG subbox data to generate realistic galaxy images.
+          - Developed computational methods for measuring merger observability timescales from CNN classification results.
 
-      - company: California Institute of Technology
-        position: Visiting Professor
-        location: Pasadena, California, US
-        start_date: 1933
-        end_date: 1933
+      - company: Department of Physics, University of Florida
+        position: Undergraduate Researcher
+        location: Gainesville, Florida, US
+        start_date: 2022
+        end_date: 2024
+        summary: I worked in Laura Blecha's research group, focusing on galaxy evolution and galaxy mergers.
         highlights:
-          - Description 1.
-          - Description 2.
+          - Developed scripts to use stellar density as a flux proxy for calculating nonparametric morphological parameters of simulated galaxy mergers.
+          - Modified and extended Illustris Python and AREPO tools packages to visualize stellar density distributions of galaxy mergers in the TNG100 subboxes.
 
-      - company: Kaiser Wilhelm Institute for Physics
-        position: Director
-        location: Berlin, Germany
-        start_date: 1917
-        end_date: 1933
+      # - company: Kaiser Wilhelm Institute for Physics
+      #   position: Director
+      #   location: Berlin, Germany
+      #   start_date: 1917
+      #   end_date: 1933
 
-      - company: Karl-Ferdinand University
-        position: Professor of Theoretical Physics
-        location: Prague, Czechoslovakia
-        start_date: 1911
-        end_date: 1917
+      # - company: Karl-Ferdinand University
+      #   position: Professor of Theoretical Physics
+      #   location: Prague, Czechoslovakia
+      #   start_date: 1911
+      #   end_date: 1917
 
-      - company: University of Zurich
-        position: Associate Professor of Theoretical Physics
-        location: Zurich, Switzerland
-        start_date: 1909
-        end_date: 1911
+      # - company: University of Zurich
+      #   position: Associate Professor of Theoretical Physics
+      #   location: Zurich, Switzerland
+      #   start_date: 1909
+      #   end_date: 1911
 
-    Volunteer:
-      - company: People's Climate March
-        position: Lead Organizer
-        location: Zurich, Switzerland
-        start_date: 2014-04-01
-        end_date: 2015-07-01
-        summary: Lead organizer for the New York City branch of the People's Climate March, the largest climate march in history.
-        highlights:
-          - "Awarded 'Climate Hero' award by Greenpeace for my efforts organizing the march."
-          - "Men of the year 2014 by Time magazine"
+    # Volunteer:
+    #   - company: People's Climate March
+    #     position: Lead Organizer
+    #     location: Zurich, Switzerland
+    #     start_date: 2014-04-01
+    #     end_date: 2015-07-01
+    #     summary: Lead organizer for the New York City branch of the People's Climate March, the largest climate march in history.
+    #     highlights:
+    #       - "Awarded 'Climate Hero' award by Greenpeace for my efforts organizing the march."
+    #       - "Men of the year 2014 by Time magazine"
 
     Awards:
-      - title: Nobel Prize in Physics
-        authors:
-          - "Royal Swedish Academy of Sciences"
-        date: 1921-11-01
-        awarder: Royal Swedish Academy of Sciences
-        url: https://www.nobelprize.org/prizes/physics/1921/einstein/biographical/
-        summary: The Nobel Prizes are five separate prizes that, according to Alfred Nobel's will of 1895, are awarded to 'those who, during the preceding year, have conferred the greatest benefit to humankind.'
+      - title: Honorable Mention
+        # authors:
+        #   - "National Science Foundation Graduate Research Fellowship Program"
+        date: 2026-04-12
+        awarder: National Science Foundation Graduate Research Fellowship Program
+        url: https://www.research.gov/grfp/AwardeeList.do?method=loadAwardeeList
+        summary: Awarded for outstanding academic achievement and research potential
 
-      - title: Max Planck Medal
-        authors:
-          - "German Physical Society"
-        date: 2029
-        awarder: German Physical Society
-        summary: Awarded for outstanding scientific achievement
+      - title: Magna Cum Laude
+        # authors:
+        #   - "German Physical Society"
+        date: 2024
+        awarder: Department of Astronomy, University of Florida
+        summary: Awarded for senior thesis presentation and overall academic achievement in the fields of physics and astronomy
 
     Publications:
-      - title: Zur Elektrodynamik bewegter Körper
+      - title: "A CNN-based Morphological Examination of Two Galaxy Mergers & their Observability Timescales in the High-Temporal-Resolution TNG50 Subboxes"
         authors:
-          - Albert Einstein
-        publisher: Annalen der Physik
-        releaseDate: 1905-06-30
-        url: https://en.wikisource.org/wiki/Translation:On_the_Electrodynamics_of_Moving_Bodies
-        summary: It concerned an interpretation of the Michelson–Morley experiment and the properties of light and time. Special relativity incorporates the principle that the speed of light is the same for all inertial observers regardless of the state of motion of the source.
+          - Austin D. Fraley, Laura Blecha, Aimee L. Schechter, Xuejian Shen, and Julia M. Comerford
+        publisher: Submitted to ApJ
+        releaseDate: 2026-12-02
+        url: https://arxiv.org/abs/2612.03013
+        summary: We use a CNN to analyze synthetic observations of two galaxy mergers from the high-temporal-resolution TNG50 subboxes and highlight the complex interplay of merger dynamics, star formation, and AGN feedback.
 
-      - title: Über einen die Erzeugung und Verwandlung des Lichtes betreffenden heuristischen Gesichtspunkt
+      - title: "Beyond the Brightest: A Deep Learning Approach to Identifying Major and Minor Galaxy Mergers in CANDELS at z ~ 1"
         authors:
-          - Albert Einstein
-        publisher: Annalen der Physik
-        releaseDate: 1905-03-18
-        url: https://de.wikisource.org/wiki/Über_einen_die_Erzeugung_und_Verwandlung_des_Lichtes_betreffenden_heuristischen_Gesichtspunkt
-        summary: In the second paper, he applied the quantum theory to light to explain the photoelectric effect. In particular, he used the idea of light quanta (photons) to explain experimental results, but stressed the importance of the experimental results. The importance of his work on the photoelectric effect earned him the Nobel Prize in Physics in 1921.
+          - Aimee L. Schechter, Aleksandra Ćiprijanović, Xuejian Shen, Rebecca Nevin, Julia M. Comerford, Aaron Stemo, Laura Blecha, Austin Fraley
+        publisher: ApJ
+        releaseDate: 2026-07-17
+        url: https://iopscience.iop.org/article/10.3847/1538-4357/ae7a43
+        summary: We apply a deep learning approach to identify major and minor galaxy mergers in CANDELS at z ~ 1 to prepare for upcoming surveys and observations at higher redshifts, while highlighting the potential and limitations of CNNs.
 
-      - title: Die Grundlage der allgemeinen Relativitätstheorie
+      - title: "The Importance of Neural Network Hyperparameters in Determining Age Inference Quality"
         authors:
-          - Albert Einstein
-        publisher: Annalen der Physik
-        releaseDate: 1916-03-20
-        url: https://de.wikisource.org/wiki/Die_Grundlage_der_allgemeinen_Relativitätstheorie
-        summary: The publication of the theory of general relativity made him internationally famous. He was professor of physics at the universities of Zurich (1909–1911) and Prague (1911–1912), before he returned to ETH Zurich (1912–1914).
+          - Jamie Tayar, and 28 co-authors including Austin Fraley
+        publisher: RNAAS
+        releaseDate: 2023-15-20
+        url: https://iopscience.iop.org/article/10.3847/2515-5172/ad16d3
+        summary: We explored different hyperparameter configurations and neural network architectures to determine their impact on the quality of age inference in stellar populations.
 
     Skills:
       - name: Physics
